@@ -220,7 +220,7 @@ module.exports = {
           gioiTinh: 'Nam',
           danToc: 'Kinh',
           tonGiao: 'Phật giáo',
-          cccd: '0012345678901',
+          cccd: '001234567899',
           ngayCap: new Date('2021-01-15'),
           noiCap: 'Cục Cảnh sát QLHC về TTXH - Hà Nội',
           ngheNghiep: 'Kỹ sư phần mềm',
